@@ -1,6 +1,6 @@
 This is an overview of the main features and releases that are planned for FlowCraft:
 
-- [x] 1.2.x: **Add the ``inspect`` run mode** to track the progress of nextflow pipelines in the terminal and broadcasting to a web app.
+- [x] 1.2.x: **Add the ``inspect`` run mode** to track the progress of nextflow pipelines in the terminal and broadcasting to a web app. Also the refactor of the name from assemblerflow to flowcraft.
 
 - [ ] 1.3.x: **Add the ``report`` run mode** to visualize the reports of the pipeline using the flowcraft web app.
    - [ ] Limit the size and compress the ``report.json`` output.
