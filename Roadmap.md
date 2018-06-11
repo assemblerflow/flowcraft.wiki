@@ -11,3 +11,5 @@ This is an overview of the main features and releases that are planned for FlowC
 - [ ] 1.4.x: **Revamp the ``params`` system** to allow process specific parameters and the injection of *extra parameters*.
 
 - [ ] 1.5.x: **Revamp the ``recipes`` system** to take advantage of the ``params`` implementation.
+
+- [ ] 1.6.x: Add ``build`` mode to webservice ??
