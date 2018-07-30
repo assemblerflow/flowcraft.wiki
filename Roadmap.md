@@ -7,9 +7,11 @@ This is an overview of the main features and releases that are planned for FlowC
    - [x] Create a REST API in the flowcraft web service to receive report data.
    - [ ] Add ``report`` run mode to send report data to the web service.
    - [ ] Create the frontend of the reports (https://github.com/assemblerflow/flowcraft-webapp).
+   - [ ] Add option to export pipeline parameters as JSON
 
 - [ ] 1.4.x: **Revamp the ``params`` system** to allow process specific parameters and the injection of *extra parameters*.
    - [x] Process specific parameters
+   - [ ] Add support for automatic handling of paired and single end FastQ
    - [ ] Custom extra parameters
    - [ ] Add long-read support 
 
